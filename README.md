@@ -1,6 +1,7 @@
 # 67 Programs
 
 **Four tiny Windows programs. One answer.**
+<div align="center">
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-7C6BFF?style=for-the-badge)
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-FF5D8F?style=for-the-badge)
@@ -17,10 +18,9 @@
 
 1. Unzip the folder.
 2. Double-click any program.
-3. 67.
 
 | Program | What it does |
-|:-:|:--|:--|
+|:-:|:--|
 | `Calculator.exe` | Looks completely normal. Every answer is 67. |
 | `67 Keyboard.exe` | Everything you type comes out as 6 7 6 7. |
 | `67 Clicks.exe` | Every left click pops up a manga-style 6, then a 7. |
